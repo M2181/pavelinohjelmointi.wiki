@@ -2,7 +2,7 @@ Projektin tavoitteena oli opetella käyttämään Laravel Frameworkkia ja kehitt
 
 # Laravel
 
-Kurssin viimeisillä kerroilla käytiin todella hyvin läpi Laravel Frameworkkia ja sen ominaisuuksia. Laravel päätettiin ottaa käyttöön kurssilla todetun tehokkuuden ansiosta.
+Kurssin viimeisillä kerroilla käytiin todella hyvin läpi Laravel Frameworkkia ja sen ominaisuuksia. Laravel päätettiin ottaa käyttöön kurssilla todetun tehokkuuden ansiosta. Laravelin ansiosta mm. kirjautumis/rekisteröitymis ominaisuudet saatiin aikaan yhdellä komennolla.
 
 # Bootstrap
 
