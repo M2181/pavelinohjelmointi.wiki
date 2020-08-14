@@ -1,5 +1,4 @@
 # Etusivu
-
 ![etusivu kaikessa kauneudessaan](https://i.imgur.com/LlEYDlb.jpg)
 Etusivun muotoiluun ei haluttu käyttää yhtään aikaa, koska mielenkiinnon kohde oli palvelinpuolen koodin kehittämisessä.
 
@@ -9,3 +8,7 @@ Tuotteet simppelisti Bootstrap box modeleissa. Kirjautumaton käyttäjä ohajata
 
 # Kirjautuminen
 ![](https://i.imgur.com/GNoGZwk.jpg)
+
+# Admin näkymä
+![](https://i.imgur.com/rVFk8GF.jpg)
+Adminille näytetään navigointi baarissa myös linkit "lisää tuote" ja "Muokkaa tuotteita".
