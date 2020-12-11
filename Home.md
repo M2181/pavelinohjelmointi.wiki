@@ -6,3 +6,5 @@ Tässä myös maailman raskain kuntakartta toteutettuna tekniikoilla Openstreetm
 (ei mobiilitoimivuutta ilman hiirtä)
 https://student.labranet.jamk.fi/~M2181/testikansio/
 
+DIJKSTRA:
+https://student.labranet.jamk.fi/~M2181/dijkstra/dijkstra.html?
